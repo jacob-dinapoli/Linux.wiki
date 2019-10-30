@@ -1,1 +1,1 @@
-Welcome to the Linux wiki!
+# # # # # # # # # # # # ## ### Welcome to the Linux wiki!
